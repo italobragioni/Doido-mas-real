@@ -2,7 +2,7 @@
 
 Canal dark de curiosidades em português. Shorts verticais, 60 a 80 segundos, com voz do ElevenLabs. Tudo o mais — ilustrações, animação, legendas, trilha e capa — é feito por código neste repositório. **Não usar geração de imagem ou vídeo por IA.**
 
-Postagens: **12:00 e 18:00 (America/Sao_Paulo), todos os dias, públicas.**
+Postagens: **12:00 e 18:00 (America/Sao_Paulo), todos os dias, públicas.** As tarefas rodam às 10:41 e às 16:41 e agendam o post no vidIQ para o horário certo.
 
 ## 1. Preparar
 - Clone este repositório (com permissão de escrita). Leia `historico.md` para não repetir temas nem fatos.
@@ -57,30 +57,33 @@ python3 engine/render.py videos/<pasta>             # vídeo final <slug>.mp4 (~
 ```
 Confira a duração (60 a 80 s) e veja alguns quadros do mp4 com `ffmpeg -ss`.
 
-## 8. Publicar
+## 8. Publicar (vidIQ só para postar)
 1. Commit da pasta do vídeo (spec, art, voz.mp3, capa.jpg) em `main` e push. O mp4 não vai para `main`.
-2. Hospedagem do arquivo: em uma pasta temporária, crie um repositório git com a branch órfã `saida` contendo só `<slug>.mp4` e `capa.jpg`. Depois faça `git push -f origin saida`, que substitui o vídeo anterior. Links públicos:
+2. Hospedagem do arquivo: em uma pasta temporária, crie um repositório git com a branch órfã `saida` contendo só `<slug>.mp4` e `capa.jpg`. Depois faça `git push -f origin saida`. Links públicos:
    - `https://raw.githubusercontent.com/italobragioni/doido-mas-real/saida/<slug>.mp4`
    - `https://raw.githubusercontent.com/italobragioni/doido-mas-real/saida/capa.jpg`
-   Releases do GitHub não são permitidas nesta sessão.
-3. Upload pelo Zapier: `youtube_upload_video`, **sempre com `connection_id` da conexão do canal Doido, Mas Real** (ver CONFIG abaixo). A conexão padrão do Zapier é o canal Cidade Blocolândia e não pode ser usada. Campos:
-   - `video`: link do mp4
-   - `thumbnail`: link da capa
+3. `vidiq_video_upload` com `url` = link do mp4. Ele devolve o `uploadId`.
+4. `vidiq_upload_image` com `image` = link da capa. Ele devolve o `imageId`.
+5. `vidiq_social_post_draft_create` com:
+   - `platform: YOUTUBE`
+   - `platformAccountId: UCXF_LXssYQfK9Ikr3_77MFQ`
+   - `privacyStatus: public`
+   - `publishAt`: hoje às `12:00:00-03:00` ou `18:00:00-03:00`. Se o horário já passou, omita e publique na hora.
    - `title`: até 100 caracteres, terminando com `#shorts`
-   - `description`
+   - `text`: descrição com 2 linhas sobre os fatos, "Segue o @doido.masreal pra mais coisas doidas, mas reais." e hashtags
    - `tags`
-   - `privacy_status: public`
-   - `category_id`: Educação (27)
-   - `default_language` e `default_audio_language`: `pt`
-   - `made_for_kids: false`
-   - `notify_subscribers: true`
-   A tarefa roda cerca de 25 min antes do horário, e o vídeo sobe público assim que fica pronto, perto de 12:00 ou 18:00.
-4. Antes do upload, confirme com `GET https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true` (mesmo `connection_id`) que o canal é **@doido.masreal** (id `UCXF_LXssYQfK9Ikr3_77MFQ`). Se não for, **não publique**: avise o Italo.
-5. Acrescente uma linha em `historico.md`, faça commit e push.
+   - `thumbnailImageId`
+   - `categoryId: 27`
+   Não aceite as ofertas de legenda ou corte de pausas: o vídeo já tem legenda.
+6. `vidiq_social_post_publish` com o `postId` e a `revision`. **O Italo já aprovou em 07/12/2026 a publicação automática diária às 12:00 e às 18:00, sem confirmação a cada vídeo.**
+7. Confira com `vidiq_social_post_status` que ficou `scheduled` ou `completed`.
+8. Acrescente uma linha em `historico.md`, faça commit e push.
+- O plano grátis do vidIQ permite 3 uploads no YouTube por dia (zera à meia-noite do Pacífico). 2 por dia cabem.
+- **Não use outras ferramentas pagas do vidIQ** (gerar vídeo, imagem, outliers etc.). Pesquisa só pelo Zapier e pela web.
 
 ## CONFIG
 - Canal: Doido, Mas Real — `UCXF_LXssYQfK9Ikr3_77MFQ`
-- Zapier YouTube `connection_id` do Doido, Mas Real: `PREENCHER`
+- Zapier: use só `youtube_make_api_get_request` para pesquisar virais (leitura). Nunca poste pelo Zapier: a conexão dele é do canal Cidade Blocolândia.
 - Voz ElevenLabs: `8lHuEkQGoGlksWKGxlja` (Carlitos), modelo `eleven_v4`
 
 ## 9. Avisar
