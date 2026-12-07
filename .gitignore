@@ -1,0 +1,5 @@
+_png/
+_scenes/
+preview.png
+*.mp4
+__pycache__/

@@ -1,0 +1,158 @@
+{
+ "slug": "seu-corpo-faz-isso",
+ "titulo_youtube": "Seu corpo faz isso e você nem sabia 🤯 #shorts",
+ "narration": "Seu estômago tenta se digerir todo dia. E essa nem é a coisa mais doida do seu corpo. O ácido do estômago é tão forte que atacaria o próprio estômago. Por isso ele troca a camada de dentro a cada poucos dias. De manhã, você está quase um centímetro mais alto. Durante o dia, a coluna vai se comprimindo. Seu cérebro pesa uns dois por cento do corpo, mas gasta cerca de vinte por cento da sua energia. Bebês nascem com uns trezentos ossos. Adultos têm duzentos e seis. Eles vão se juntando enquanto você cresce. Você não consegue fazer cócegas em você mesmo. O cérebro prevê o movimento e cancela a sensação. A córnea, na frente do seu olho, não tem vasos sanguíneos. Ela pega oxigênio direto do ar. Doido, mas real. Comenta qual te pegou e segue pra parte dois.",
+ "scenes": [
+  {
+   "type": "hook",
+   "from_sentence": 0,
+   "hook_title": [
+    "6 COISAS DO",
+    "SEU CORPO QUE",
+    "PARECEM MENTIRA"
+   ],
+   "art": "stomach",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "o2",
+     "mode": "rise",
+     "count": 6,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "from_sentence": 2,
+   "num": "#1",
+   "title": "ÁCIDO PERIGOSO",
+   "art": "stomach_shield",
+   "pills": [
+    {
+     "text": "NOVA CAMADA A CADA POUCOS DIAS",
+     "at_sentence": 3,
+     "color": "white",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "from_sentence": 4,
+   "num": "#2",
+   "title": "MAIS ALTO DE MANHÃ",
+   "art": "spine",
+   "pills": [
+    {
+     "text": "+1 CM",
+     "at_sentence": 4,
+     "delay": 1.0,
+     "y": 480,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "from_sentence": 6,
+   "num": "#3",
+   "title": "CÉREBRO COMILÃO",
+   "art": "brain_battery",
+   "art_y": 800,
+   "art_size": 760,
+   "pills": [
+    {
+     "text": "2% DO PESO",
+     "at_sentence": 6,
+     "delay": 0.9,
+     "y": 1170,
+     "color": "white"
+    },
+    {
+     "text": "20% DA ENERGIA",
+     "at_sentence": 6,
+     "delay": 3.0,
+     "y": 1285
+    }
+   ]
+  },
+  {
+   "from_sentence": 7,
+   "num": "#4",
+   "title": "OSSOS QUE SOMEM?",
+   "art": "bone_big",
+   "art_size": 700,
+   "sprites": [
+    {
+     "name": "bone_small",
+     "count": 10,
+     "size": 150
+    }
+   ],
+   "counter": {
+    "from": 300,
+    "to": 206,
+    "at_sentence": 7,
+    "delay": 0.6,
+    "to_sentence": 8,
+    "fmt": "{} OSSOS"
+   }
+  },
+  {
+   "from_sentence": 10,
+   "num": "#5",
+   "title": "CÓCEGAS EM SI MESMO?",
+   "art": "tickle",
+   "anim": "wiggle",
+   "art2": {
+    "name": "brain_block",
+    "at_sentence": 11
+   },
+   "pills": [
+    {
+     "text": "SENSAÇÃO CANCELADA",
+     "at_sentence": 11,
+     "delay": 0.5,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "from_sentence": 12,
+   "num": "#6",
+   "title": "O OLHO QUE RESPIRA",
+   "art": "eye",
+   "art_size": 860,
+   "sprites": [
+    {
+     "name": "o2",
+     "mode": "rise",
+     "count": 6,
+     "size": 100,
+     "at_sentence": 13
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "from_sentence": 14,
+   "art": "logo"
+  }
+ ],
+ "thumb": {
+  "line1": "SEU CORPO",
+  "line2": "É DOIDO!",
+  "pill": "6 FATOS QUE PARECEM MENTIRA",
+  "arts": [
+   "stomach",
+   "brain_battery"
+  ]
+ },
+ "descricao": "6 coisas do seu corpo que parecem mentira: o estômago que se renova, o cérebro comilão, os ossos que somem e o olho que respira.\n\nSegue o @doido.masreal pra mais coisas doidas, mas reais.\n\n#curiosidades #corpohumano #voceSabia #shorts",
+ "tags": [
+  "curiosidades",
+  "corpo humano",
+  "você sabia",
+  "fatos",
+  "shorts",
+  "doido mas real"
+ ]
+}
