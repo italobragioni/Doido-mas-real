@@ -1,0 +1,251 @@
+{
+ "slug": "animais-que-parecem-mentira",
+ "titulo_youtube": "Esses animais parecem mentira, mas são reais 🤯 #shorts",
+ "narration": "Existe um animal que faz cocô quadrado. E essa nem é a coisa mais doida do mundo animal. É o vombate, da Austrália. O intestino dele molda o cocô em cubinhos, e ele usa pra marcar território. O polvo tem 3 corações. E o sangue dele é azul, por causa do cobre que carrega o oxigênio. Borboletas sentem o gosto das coisas com os pés. Elas pousam numa planta e provam com as patas. Os tubarões existem há mais de 400 milhões de anos. Eles são mais antigos que as árvores! Flamingos nascem cinza. Eles ficam rosa por causa dos pigmentos do que comem. Coalas têm impressões digitais quase iguais às nossas. Nem no microscópio é fácil diferenciar das humanas. A estrela-do-mar não tem cérebro. E no lugar do sangue, ela usa água do mar. O soco do camarão-louva-a-deus é tão rápido que cria bolhas na água. Quando elas estouram, soltam calor e até um flash de luz. Doido, mas real. Comenta qual te pegou e segue pra parte dois.",
+ "scenes": [
+  {
+   "type": "hook",
+   "from_sentence": 0,
+   "hook_title": [
+    "8 FATOS DE",
+    "ANIMAIS QUE",
+    "PARECEM MENTIRA"
+   ],
+   "art": "wombat_shock",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "poo_cube",
+     "mode": "rise",
+     "count": 6,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "from_sentence": 2,
+   "num": "#1",
+   "title": "COCÔ QUADRADO",
+   "art": "wombat",
+   "sprites": [
+    {
+     "name": "poo_cube",
+     "count": 6,
+     "size": 120,
+     "at_sentence": 3
+    }
+   ],
+   "pills": [
+    {
+     "text": "MARCA TERRITÓRIO",
+     "at_sentence": 3,
+     "delay": 1.6,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "from_sentence": 4,
+   "num": "#2",
+   "title": "3 CORAÇÕES",
+   "art": "octopus",
+   "anim": "pulse",
+   "sprites": [
+    {
+     "name": "heart_blue",
+     "count": 3,
+     "size": 160,
+     "at_sentence": 4,
+     "delay": 0.5
+    }
+   ],
+   "pills": [
+    {
+     "text": "SANGUE AZUL",
+     "at_sentence": 5,
+     "delay": 0.6,
+     "color": "blue",
+     "size": 60
+    }
+   ]
+  },
+  {
+   "from_sentence": 6,
+   "num": "#3",
+   "title": "GOSTO NOS PÉS",
+   "art": "butterfly",
+   "sprites": [
+    {
+     "name": "tongue",
+     "count": 4,
+     "size": 110,
+     "at_sentence": 7
+    }
+   ],
+   "pills": [
+    {
+     "text": "PROVA COM AS PATAS",
+     "at_sentence": 7,
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "from_sentence": 8,
+   "num": "#4",
+   "title": "MAIS VELHO QUE ÁRVORE",
+   "art": "shark",
+   "anim": "float",
+   "counter": {
+    "from": 0,
+    "to": 400,
+    "at_sentence": 8,
+    "delay": 0.3,
+    "to_sentence": 8,
+    "to_delay": 0.6,
+    "fmt": "{} MI DE ANOS",
+    "y": 1260
+   },
+   "sprites": [
+    {
+     "name": "tree_small",
+     "count": 4,
+     "size": 170,
+     "at_sentence": 9
+    }
+   ]
+  },
+  {
+   "from_sentence": 10,
+   "num": "#5",
+   "title": "NASCEM CINZA",
+   "art": "flamingo_grey",
+   "art2": {
+    "name": "flamingo_pink",
+    "at_sentence": 11
+   },
+   "sprites": [
+    {
+     "name": "shrimp_small",
+     "mode": "rise",
+     "count": 5,
+     "size": 110,
+     "at_sentence": 11
+    }
+   ],
+   "pills": [
+    {
+     "text": "PIGMENTO DA COMIDA",
+     "at_sentence": 11,
+     "delay": 1.0,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "from_sentence": 12,
+   "num": "#6",
+   "title": "DIGITAL DE GENTE",
+   "art": "koala",
+   "sprites": [
+    {
+     "name": "fingerprint",
+     "count": 4,
+     "size": 140,
+     "at_sentence": 13
+    }
+   ],
+   "pills": [
+    {
+     "text": "QUASE IGUAIS ÀS NOSSAS",
+     "at_sentence": 12,
+     "delay": 1.6,
+     "color": "white",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "from_sentence": 14,
+   "num": "#7",
+   "title": "SEM CÉREBRO",
+   "art": "starfish",
+   "anim": "wiggle",
+   "sprites": [
+    {
+     "name": "drop",
+     "mode": "rise",
+     "count": 6,
+     "size": 110,
+     "at_sentence": 15
+    }
+   ],
+   "pills": [
+    {
+     "text": "ÁGUA DO MAR NO LUGAR DO SANGUE",
+     "at_sentence": 15,
+     "delay": 0.6,
+     "color": "blue",
+     "size": 42
+    }
+   ]
+  },
+  {
+   "from_sentence": 16,
+   "num": "#8",
+   "title": "O SOCO MAIS RÁPIDO",
+   "art": "mantis_shrimp",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "bubble",
+     "count": 6,
+     "size": 120,
+     "at_sentence": 16,
+     "delay": 1.5
+    },
+    {
+     "name": "flash",
+     "mode": "rise",
+     "count": 4,
+     "size": 160,
+     "at_sentence": 17,
+     "delay": 0.6
+    }
+   ],
+   "pills": [
+    {
+     "text": "CALOR + FLASH DE LUZ",
+     "at_sentence": 17,
+     "delay": 1.2
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "from_sentence": 18,
+   "art": "logo"
+  }
+ ],
+ "thumb": {
+  "line1": "ESSES BICHOS",
+  "line2": "SÃO DOIDOS!",
+  "pill": "8 FATOS QUE PARECEM MENTIRA",
+  "arts": [
+   "octopus",
+   "wombat"
+  ]
+ },
+ "descricao": "8 animais que parecem mentira: o vombate do cocô quadrado, o polvo de 3 corações e sangue azul, o tubarão mais velho que as árvores e o camarão que solta luz com um soco.\n\nSegue o @doido.masreal pra mais coisas doidas, mas reais.\n\n#curiosidades #animais #voceSabia #shorts",
+ "tags": [
+  "curiosidades",
+  "animais",
+  "você sabia",
+  "fatos sobre animais",
+  "vombate",
+  "polvo",
+  "camarão louva-a-deus",
+  "shorts",
+  "doido mas real"
+ ]
+}
