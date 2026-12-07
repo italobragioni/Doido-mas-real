@@ -9,11 +9,13 @@ Postagens: **12:00 e 18:00 (America/Sao_Paulo), todos os dias, públicas.**
 - Pasta do vídeo: `videos/AAAA-MM-DD-HHMM-<tema>/` (HHMM = 1200 ou 1800).
 
 ## 2. Ideia baseada no que viralizou lá fora
-- Use `vidiq_outliers` com `contentType: "short"`, `language: "en"` e `publishedWithin: "threeMonths"`. Alterne o tema a cada vídeo:
+- Pesquise Shorts em inglês que viralizaram com `youtube_make_api_get_request` do Zapier (só leitura):
+  - `GET https://www.googleapis.com/youtube/v3/search` com `part=snippet`, `type=video`, `videoDuration=short`, `order=viewCount`, `relevanceLanguage=en`, `publishedAfter=<90 dias atrás>`, `maxResults=25` e um `q` do tema do dia.
+  - Depois `GET https://www.googleapis.com/youtube/v3/videos` com `part=statistics,snippet` e os ids para ver views e likes.
+- Alterne o tema a cada vídeo:
   corpo humano · animais · espaço · oceano · história · comida · psicologia · lugares do mundo · objetos do dia a dia · tecnologia · natureza · insetos.
-  Exemplos de `keyword`: "weird facts that sound fake", "facts about animals you didn't know", "space facts".
-- Escolha um vídeo com breakout alto no formato lista de curiosidades. Se ajudar, leia a transcrição (`vidiq_video_transcript`) para entender o ângulo.
-- **Não copie.** Escreva um roteiro próprio em português, com o mesmo tipo de gancho.
+  Exemplos de `q`: "weird facts that sound fake", "animal facts you didn't know", "space facts #shorts".
+- Escolha o ângulo que mais viralizou (formato lista de curiosidades). **Não copie.** Escreva um roteiro próprio em português.
 - **Só fatos bem estabelecidos.** Confira cada fato com uma busca na web. Na dúvida, troque o fato.
 
 ## 3. Roteiro (narração)
@@ -56,22 +58,30 @@ python3 engine/render.py videos/<pasta>             # vídeo final <slug>.mp4 (~
 Confira a duração (60 a 80 s) e veja alguns quadros do mp4 com `ffmpeg -ss`.
 
 ## 8. Publicar
-1. Commit da pasta do vídeo (spec, art, voz.mp3, capa.jpg). O mp4 não vai no git.
-2. `gh release create <pasta> videos/<pasta>/<slug>.mp4 videos/<pasta>/capa.jpg -t "<titulo>" -n "Doido, Mas Real"` no repositório `italobragioni/doido-mas-real`.
-3. `vidiq_video_upload` com `url` = link do asset mp4 da release (`https://github.com/italobragioni/doido-mas-real/releases/download/<pasta>/<slug>.mp4`). Ele devolve o `uploadId`.
-4. `vidiq_upload_image` com o link do asset `capa.jpg`. Ele devolve o `imageId`.
-5. `vidiq_social_post_draft_create` com:
-   - `platform: YOUTUBE`
-   - `platformAccountId: UCXF_LXssYQfK9Ikr3_77MFQ`
-   - `privacyStatus: public`
-   - `publishAt`: hoje às 12:00 ou 18:00, `-03:00`
+1. Commit da pasta do vídeo (spec, art, voz.mp3, capa.jpg) em `main` e push. O mp4 não vai para `main`.
+2. Hospedagem do arquivo: em uma pasta temporária, crie um repositório git com a branch órfã `saida` contendo só `<slug>.mp4` e `capa.jpg`. Depois faça `git push -f origin saida`, que substitui o vídeo anterior. Links públicos:
+   - `https://raw.githubusercontent.com/italobragioni/doido-mas-real/saida/<slug>.mp4`
+   - `https://raw.githubusercontent.com/italobragioni/doido-mas-real/saida/capa.jpg`
+   Releases do GitHub não são permitidas nesta sessão.
+3. Upload pelo Zapier: `youtube_upload_video`, **sempre com `connection_id` da conexão do canal Doido, Mas Real** (ver CONFIG abaixo). A conexão padrão do Zapier é o canal Cidade Blocolândia e não pode ser usada. Campos:
+   - `video`: link do mp4
+   - `thumbnail`: link da capa
    - `title`: até 100 caracteres, terminando com `#shorts`
-   - `text`: descrição com 2 linhas sobre os fatos, "Segue o @doido.masreal pra mais coisas doidas, mas reais." e hashtags
+   - `description`
    - `tags`
-   - `thumbnailImageId`
-   - `categoryId: 27` (Educação)
-6. `vidiq_social_post_publish` com o `postId` e a `revision`. O dono do canal já aprovou a publicação diária automática nesses horários.
-7. Acrescente uma linha em `historico.md`, faça commit e push.
+   - `privacy_status: public`
+   - `category_id`: Educação (27)
+   - `default_language` e `default_audio_language`: `pt`
+   - `made_for_kids: false`
+   - `notify_subscribers: true`
+   A tarefa roda cerca de 25 min antes do horário, e o vídeo sobe público assim que fica pronto, perto de 12:00 ou 18:00.
+4. Antes do upload, confirme com `GET https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true` (mesmo `connection_id`) que o canal é **@doido.masreal** (id `UCXF_LXssYQfK9Ikr3_77MFQ`). Se não for, **não publique**: avise o Italo.
+5. Acrescente uma linha em `historico.md`, faça commit e push.
+
+## CONFIG
+- Canal: Doido, Mas Real — `UCXF_LXssYQfK9Ikr3_77MFQ`
+- Zapier YouTube `connection_id` do Doido, Mas Real: `PREENCHER`
+- Voz ElevenLabs: `8lHuEkQGoGlksWKGxlja` (Carlitos), modelo `eleven_v4`
 
 ## 9. Avisar
 Mande ao Italo uma mensagem curta (`SendUserMessage`) com o título, o horário agendado e os 8 fatos. Se algo falhar (voz, render, upload), diga exatamente onde parou.
