@@ -1,0 +1,236 @@
+{
+ "slug": "oceano-que-parece-mentira",
+ "titulo_youtube": "O fundo do mar é mais doido do que você imagina 🤯 #shorts",
+ "narration": "O Monte Everest cabe inteiro no fundo do mar. E essa nem é a coisa mais doida do oceano. A Fossa das Marianas tem quase 11 km de profundidade. Com o Everest lá dentro, ainda sobrariam 2 km de água por cima! Lá embaixo, a pressão é mais de 1.000 vezes maior que aqui em cima. Um copo de isopor que desce até lá volta todo encolhido. Existem lagos no fundo do mar. São poças de água tão salgada que nem se misturam com o mar, e muito bicho que entra ali morre. A maior cachoeira do mundo fica embaixo d'água. Perto da Groenlândia, a água gelada despenca uns 3.500 metros. Tem água a quase 400 graus no fundo do oceano. Ela sai de fontes vulcânicas e não ferve, porque a pressão não deixa. Pelo menos metade do oxigênio que você respira vem do mar. Quem produz são seres microscópicos chamados fitoplâncton. Em 1997, microfones no oceano gravaram um som gigante, o Bloop. Muita gente jurou que era um monstro, mas era gelo rachando na Antártida. A gente tem mapas melhores de Marte do que do fundo do nosso mar. A maior parte do fundo do oceano nunca foi mapeada em detalhe. Doido, mas real. Comenta qual te pegou e segue pra parte dois.",
+ "scenes": [
+  {
+   "type": "hook",
+   "from_sentence": 0,
+   "hook_title": [
+    "8 FATOS DO",
+    "OCEANO QUE",
+    "PARECEM MENTIRA"
+   ],
+   "art": "everest_sea",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "bubble",
+     "mode": "rise",
+     "count": 6,
+     "size": 90
+    }
+   ]
+  },
+  {
+   "from_sentence": 2,
+   "num": "#1",
+   "title": "O EVEREST AFUNDA",
+   "art": "trench",
+   "pills": [
+    {
+     "text": "QUASE 11 KM",
+     "at_sentence": 2,
+     "delay": 1.0,
+     "color": "white"
+    },
+    {
+     "text": "+2 KM DE ÁGUA POR CIMA",
+     "at_sentence": 3,
+     "delay": 0.8,
+     "color": "blue",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "from_sentence": 4,
+   "num": "#2",
+   "title": "PRESSÃO ESMAGADORA",
+   "art": "cup_big",
+   "anim": "pulse",
+   "art2": {
+    "name": "cup_small",
+    "at_sentence": 5,
+    "delay": 1.0
+   },
+   "pills": [
+    {
+     "text": "+1.000 VEZES A PRESSÃO",
+     "at_sentence": 4,
+     "delay": 1.2,
+     "color": "red",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "from_sentence": 6,
+   "num": "#3",
+   "title": "LAGOS NO FUNDO DO MAR",
+   "art": "brine_lake",
+   "anim": "float",
+   "sprites": [
+    {
+     "name": "bubble",
+     "mode": "rise",
+     "count": 5,
+     "size": 80,
+     "at_sentence": 6,
+     "delay": 0.8
+    }
+   ],
+   "pills": [
+    {
+     "text": "ÁGUA SUPERSALGADA",
+     "at_sentence": 7,
+     "delay": 0.5,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "from_sentence": 8,
+   "num": "#4",
+   "title": "CACHOEIRA SUBMARINA",
+   "art": "waterfall",
+   "sprites": [
+    {
+     "name": "fish",
+     "count": 4,
+     "size": 120,
+     "at_sentence": 8,
+     "delay": 1.2
+    }
+   ],
+   "pills": [
+    {
+     "text": "UNS 3.500 METROS",
+     "at_sentence": 9,
+     "delay": 1.0,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "from_sentence": 10,
+   "num": "#5",
+   "title": "ÁGUA QUE NÃO FERVE",
+   "art": "vent",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "bubble",
+     "mode": "rise",
+     "count": 6,
+     "size": 80,
+     "at_sentence": 11
+    }
+   ],
+   "pills": [
+    {
+     "text": "QUASE 400 °C",
+     "at_sentence": 10,
+     "delay": 1.0,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "from_sentence": 12,
+   "num": "#6",
+   "title": "O MAR TE FAZ RESPIRAR",
+   "art": "phyto",
+   "anim": "wiggle",
+   "sprites": [
+    {
+     "name": "o2",
+     "count": 5,
+     "size": 120,
+     "at_sentence": 12,
+     "delay": 1.5
+    }
+   ],
+   "pills": [
+    {
+     "text": "FITOPLÂNCTON",
+     "at_sentence": 13,
+     "delay": 1.0,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "from_sentence": 14,
+   "num": "#7",
+   "title": "O SOM DO \"MONSTRO\"",
+   "art": "iceberg",
+   "sprites": [
+    {
+     "name": "note",
+     "count": 4,
+     "size": 110,
+     "at_sentence": 14,
+     "delay": 1.5
+    }
+   ],
+   "pills": [
+    {
+     "text": "BLOOP • 1997",
+     "at_sentence": 14,
+     "delay": 1.8,
+     "color": "white"
+    },
+    {
+     "text": "ERA GELO RACHANDO",
+     "at_sentence": 15,
+     "delay": 2.0,
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "from_sentence": 16,
+   "num": "#8",
+   "title": "MARTE TEM MAPA MELHOR",
+   "art": "mars_map",
+   "anim": "float",
+   "sprites": [
+    {
+     "name": "question",
+     "mode": "rise",
+     "count": 5,
+     "size": 110,
+     "at_sentence": 17
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "from_sentence": 18,
+   "art": "logo"
+  }
+ ],
+ "thumb": {
+  "line1": "O FUNDO DO MAR",
+  "line2": "É MUITO DOIDO!",
+  "pill": "8 FATOS QUE PARECEM MENTIRA",
+  "arts": [
+   "everest_sea",
+   "vent"
+  ]
+ },
+ "descricao": "8 fatos do oceano que parecem mentira: o Everest cabe inteiro na Fossa das Marianas, existem lagos no fundo do mar e a maior cachoeira do mundo fica embaixo d'água.\nTem ainda água a quase 400 graus que não ferve, o misterioso som Bloop e o fundo do mar menos mapeado que Marte.\n\nSegue o @doido.masreal pra mais coisas doidas, mas reais.\n\n#curiosidades #oceano #fundodomar #voceSabia #shorts",
+ "tags": [
+  "curiosidades",
+  "oceano",
+  "fundo do mar",
+  "você sabia",
+  "fossa das marianas",
+  "fatos sobre o oceano",
+  "bloop",
+  "mar profundo",
+  "shorts",
+  "doido mas real"
+ ]
+}

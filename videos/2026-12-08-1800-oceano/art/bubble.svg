@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+<defs>
+ <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9fb8"/><stop offset="1" stop-color="#f0607f"/></linearGradient>
+ <linearGradient id="acid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8ff5a"/><stop offset="1" stop-color="#5fd12a"/></linearGradient>
+ <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6dccb"/></linearGradient>
+ <linearGradient id="bat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b3f58"/><stop offset=".5" stop-color="#5a6080"/><stop offset="1" stop-color="#2d3046"/></linearGradient>
+ <linearGradient id="energy" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#22e6ff"/><stop offset="1" stop-color="#9dffb0"/></linearGradient>
+ <radialGradient id="iris" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0b3b2e"/><stop offset=".35" stop-color="#1fa37a"/><stop offset=".8" stop-color="#2bd1c4"/><stop offset="1" stop-color="#0f6b78"/></radialGradient>
+ <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd2a8"/><stop offset="1" stop-color="#f2a877"/></linearGradient>
+ <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fd1ff"/><stop offset="1" stop-color="#2479ff"/></linearGradient>
+</defs><defs>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd6ff"/><stop offset=".5" stop-color="#1f6fd6"/><stop offset="1" stop-color="#0b2a6b"/></linearGradient>
+ <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4fa8"/><stop offset="1" stop-color="#07163d"/></linearGradient>
+ <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b59a7a"/><stop offset="1" stop-color="#6e5440"/></linearGradient>
+ <linearGradient id="mount" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7b3c9"/><stop offset="1" stop-color="#5b6680"/></linearGradient>
+ <linearGradient id="cup" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e2f2"/></linearGradient>
+ <linearGradient id="brine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9af2c8"/><stop offset="1" stop-color="#2aa58a"/></linearGradient>
+ <linearGradient id="fall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdf6ff"/><stop offset="1" stop-color="#4fb6ff"/></linearGradient>
+ <linearGradient id="chim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b5a66"/><stop offset="1" stop-color="#2f2530"/></linearGradient>
+ <linearGradient id="heat" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff3d2e"/><stop offset="1" stop-color="#ffb020"/></linearGradient>
+ <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#a6dcff"/></linearGradient>
+ <radialGradient id="cell" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#d8ff8a"/><stop offset="1" stop-color="#3fbf4a"/></radialGradient>
+ <radialGradient id="mars" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffb07a"/><stop offset="1" stop-color="#c2461c"/></radialGradient>
+ <radialGradient id="bub" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8fdcff"/></radialGradient>
+</defs><circle cx="100" cy="100" r="80" fill="url(#bub)" stroke="#2a1630" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="72" cy="70" r="18" fill="#fff"/></svg>
