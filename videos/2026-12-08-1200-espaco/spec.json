@@ -1,0 +1,237 @@
+{
+ "slug": "espaco-que-parece-mentira",
+ "titulo_youtube": "O espaço é mais doido do que você imagina 🤯 #shorts",
+ "narration": "O ouro da sua joia pode ter nascido de uma colisão de estrelas. E essa nem é a coisa mais doida do espaço. Boa parte do ouro do universo nasce quando duas estrelas de nêutrons se chocam. Os cientistas viram isso acontecer em 2017! A Lua tem cheiro. Os astronautas da Apollo disseram que a poeira lunar cheira a pólvora queimada. O Sol não é amarelo. Visto do espaço, ele é branco, e é o nosso ar que deixa ele amarelado. Em Vênus, um dia dura mais que um ano. O planeta leva 243 dias pra girar e só 225 pra dar a volta no Sol. Saturno flutuaria numa banheira gigante. Ele é tão leve pro tamanho que é menos denso que a água. Em Marte, o pôr do sol é azul. A poeira fina de lá espalha a luz azul em volta do Sol. As pegadas dos astronautas ainda estão na Lua. Sem vento nem chuva, elas podem durar milhões de anos. Um pedacinho de estrela de nêutrons do tamanho de um cubo de açúcar pesaria 1 bilhão de toneladas. Nenhum guindaste da Terra conseguiria levantar isso. Doido, mas real. Comenta qual te pegou e segue pra parte dois.",
+ "scenes": [
+  {
+   "type": "hook",
+   "from_sentence": 0,
+   "hook_title": [
+    "8 FATOS DO",
+    "ESPAÇO QUE",
+    "PARECEM MENTIRA"
+   ],
+   "art": "gold_bar",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "star_small",
+     "mode": "rise",
+     "count": 6,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "from_sentence": 2,
+   "num": "#1",
+   "title": "OURO DE ESTRELA",
+   "art": "neutron_crash",
+   "anim": "pulse",
+   "sprites": [
+    {
+     "name": "gold_coin",
+     "count": 6,
+     "size": 120,
+     "at_sentence": 2,
+     "delay": 1.5
+    }
+   ],
+   "pills": [
+    {
+     "text": "VISTO EM 2017",
+     "at_sentence": 3,
+     "delay": 0.3,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "from_sentence": 4,
+   "num": "#2",
+   "title": "A LUA TEM CHEIRO",
+   "art": "moon_sniff",
+   "sprites": [
+    {
+     "name": "smoke",
+     "mode": "rise",
+     "count": 5,
+     "size": 150,
+     "at_sentence": 5,
+     "delay": 1.0
+    }
+   ],
+   "pills": [
+    {
+     "text": "CHEIRO DE PÓLVORA",
+     "at_sentence": 5,
+     "delay": 2.0,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "from_sentence": 6,
+   "num": "#3",
+   "title": "O SOL É BRANCO",
+   "art": "sun_yellow",
+   "anim": "pulse",
+   "art2": {
+    "name": "sun_white",
+    "at_sentence": 7,
+    "delay": 0.2
+   },
+   "pills": [
+    {
+     "text": "VISTO DO ESPAÇO",
+     "at_sentence": 7,
+     "delay": 0.4,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "from_sentence": 8,
+   "num": "#4",
+   "title": "DIA MAIOR QUE O ANO",
+   "art": "venus",
+   "sprites": [
+    {
+     "name": "clock",
+     "count": 4,
+     "size": 120,
+     "at_sentence": 9
+    }
+   ],
+   "pills": [
+    {
+     "text": "DIA: 243 DIAS",
+     "at_sentence": 9,
+     "delay": 0.8,
+     "color": "yellow",
+     "y": 1200
+    },
+    {
+     "text": "ANO: 225 DIAS",
+     "at_sentence": 9,
+     "delay": 2.2,
+     "color": "blue",
+     "y": 1300
+    }
+   ]
+  },
+  {
+   "from_sentence": 10,
+   "num": "#5",
+   "title": "SATURNO BOIA",
+   "art": "saturn_tub",
+   "anim": "float",
+   "sprites": [
+    {
+     "name": "duck",
+     "count": 3,
+     "size": 130,
+     "at_sentence": 11
+    }
+   ],
+   "pills": [
+    {
+     "text": "MENOS DENSO QUE A ÁGUA",
+     "at_sentence": 11,
+     "delay": 1.0,
+     "color": "blue",
+     "size": 46
+    }
+   ]
+  },
+  {
+   "from_sentence": 12,
+   "num": "#6",
+   "title": "PÔR DO SOL AZUL",
+   "art": "mars_sunset",
+   "pills": [
+    {
+     "text": "EM MARTE",
+     "at_sentence": 12,
+     "delay": 0.6,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "from_sentence": 14,
+   "num": "#7",
+   "title": "PEGADAS ETERNAS",
+   "art": "moon_steps",
+   "sprites": [
+    {
+     "name": "boot",
+     "count": 4,
+     "size": 120,
+     "at_sentence": 14,
+     "delay": 1.0
+    }
+   ],
+   "pills": [
+    {
+     "text": "MILHÕES DE ANOS",
+     "at_sentence": 15,
+     "delay": 1.2
+    }
+   ]
+  },
+  {
+   "from_sentence": 16,
+   "num": "#8",
+   "title": "O CUBO MAIS PESADO",
+   "art": "neutron_cube",
+   "anim": "shake",
+   "counter": {
+    "from": 0,
+    "to": 1,
+    "at_sentence": 16,
+    "delay": 3.0,
+    "to_sentence": 16,
+    "to_delay": 3.4,
+    "fmt": "{} BILHÃO DE T",
+    "y": 1260
+   },
+   "sprites": [
+    {
+     "name": "weight",
+     "mode": "rise",
+     "count": 4,
+     "size": 130,
+     "at_sentence": 17
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "from_sentence": 18,
+   "art": "logo"
+  }
+ ],
+ "thumb": {
+  "line1": "O ESPAÇO É",
+  "line2": "MUITO DOIDO!",
+  "pill": "8 FATOS QUE PARECEM MENTIRA",
+  "arts": [
+   "saturn_tub",
+   "sun_white"
+  ]
+ },
+ "descricao": "8 fatos do espaço que parecem mentira: o ouro que nasce da colisão de estrelas, a Lua com cheiro de pólvora, o dia de Vênus mais longo que o ano e Saturno que boiaria na água.\nTem ainda o pôr do sol azul de Marte e o cubinho de estrela que pesa 1 bilhão de toneladas.\n\nSegue o @doido.masreal pra mais coisas doidas, mas reais.\n\n#curiosidades #espaco #astronomia #voceSabia #shorts",
+ "tags": [
+  "curiosidades",
+  "espaço",
+  "astronomia",
+  "você sabia",
+  "fatos sobre o espaço",
+  "saturno",
+  "vênus",
+  "estrela de nêutrons",
+  "shorts",
+  "doido mas real"
+ ]
+}
