@@ -1,0 +1,232 @@
+{
+ "slug": "historia-que-parece-mentira",
+ "titulo_youtube": "A história é mais doida do que você imagina 🤯 #shorts",
+ "narration": "Cleópatra viveu mais perto do homem na Lua do que da construção das pirâmides. E essa nem é a coisa mais doida da história. A Grande Pirâmide já tinha quase 2.500 anos quando Cleópatra nasceu. Ela morreu no ano 30 antes de Cristo, e o homem pisou na Lua em 1969. A guerra mais curta da história durou uns 38 minutos. Foi entre o Reino Unido e Zanzibar, em 1896, e acabou antes do almoço. A Universidade de Oxford é mais velha que o Império Asteca. Já tinha aula lá em 1096, e a capital asteca só foi fundada em 1325. Ainda existiam mamutes quando as pirâmides do Egito ficaram prontas. Os últimos viveram numa ilha no Ártico até uns 4.000 anos atrás. Na Roma Antiga, xixi era usado para lavar roupa. E o imperador Vespasiano até cobrava imposto sobre a urina! Em 1932, a Austrália mandou soldados com metralhadoras para guerrear contra emus. E os emus venceram! Napoleão não era baixinho. Ele tinha uns 1,69 metro, uma altura normal para a época. O fax foi inventado antes do telefone. A primeira patente é de 1843, mais de 30 anos antes do telefone. Doido, mas real. Comenta qual te pegou e segue pra parte dois.",
+ "scenes": [
+  {
+   "type": "hook",
+   "from_sentence": 0,
+   "hook_title": [
+    "8 FATOS DA",
+    "HISTÓRIA QUE",
+    "PARECEM MENTIRA"
+   ],
+   "art": "pyramid_moon",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "star",
+     "mode": "rise",
+     "count": 6,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "from_sentence": 2,
+   "num": "#1",
+   "title": "CLEÓPATRA × LUA",
+   "art": "timeline",
+   "pills": [
+    {
+     "text": "QUASE 2.500 ANOS",
+     "at_sentence": 2,
+     "delay": 1.0,
+     "color": "white"
+    },
+    {
+     "text": "LUA: 1969",
+     "at_sentence": 3,
+     "delay": 2.2,
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "from_sentence": 4,
+   "num": "#2",
+   "title": "GUERRA RELÂMPAGO",
+   "art": "stopwatch",
+   "anim": "shake",
+   "counter": {
+    "from": 0,
+    "to": 38,
+    "at_sentence": 4,
+    "to_sentence": 4,
+    "to_delay": 0.6,
+    "fmt": "{} MIN"
+   }
+  },
+  {
+   "from_sentence": 6,
+   "num": "#3",
+   "title": "OXFORD > ASTECAS",
+   "art": "oxford",
+   "art2": {
+    "name": "aztec",
+    "at_sentence": 7,
+    "delay": 1.8
+   },
+   "pills": [
+    {
+     "text": "AULAS EM 1096",
+     "at_sentence": 7,
+     "delay": 0.3,
+     "color": "white"
+    },
+    {
+     "text": "ASTECAS: 1325",
+     "at_sentence": 7,
+     "delay": 1.8,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "from_sentence": 8,
+   "num": "#4",
+   "title": "MAMUTES × PIRÂMIDES",
+   "art": "mammoth",
+   "anim": "wiggle",
+   "sprites": [
+    {
+     "name": "snow",
+     "mode": "rise",
+     "count": 6,
+     "size": 70,
+     "at_sentence": 9
+    }
+   ],
+   "pills": [
+    {
+     "text": "ATÉ ~4.000 ANOS ATRÁS",
+     "at_sentence": 9,
+     "delay": 1.0,
+     "color": "blue",
+     "size": 48
+    }
+   ]
+  },
+  {
+   "from_sentence": 10,
+   "num": "#5",
+   "title": "XIXI NA LAVANDERIA",
+   "art": "laundry",
+   "anim": "wiggle",
+   "sprites": [
+    {
+     "name": "coin",
+     "count": 5,
+     "size": 100,
+     "at_sentence": 11,
+     "delay": 0.8
+    }
+   ],
+   "pills": [
+    {
+     "text": "IMPOSTO SOBRE URINA",
+     "at_sentence": 11,
+     "delay": 1.5,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "from_sentence": 12,
+   "num": "#6",
+   "title": "A GUERRA DOS EMUS",
+   "art": "emu",
+   "anim": "shake",
+   "pills": [
+    {
+     "text": "AUSTRÁLIA • 1932",
+     "at_sentence": 12,
+     "delay": 0.8,
+     "color": "white"
+    },
+    {
+     "text": "OS EMUS VENCERAM!",
+     "at_sentence": 13,
+     "delay": 0.0,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "from_sentence": 14,
+   "num": "#7",
+   "title": "NAPOLEÃO NÃO ERA BAIXO",
+   "art": "napoleon",
+   "pills": [
+    {
+     "text": "≈ 1,69 M",
+     "at_sentence": 15,
+     "delay": 0.4,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "from_sentence": 16,
+   "num": "#8",
+   "title": "FAX ANTES DO TELEFONE",
+   "art": "fax",
+   "art2": {
+    "name": "phone",
+    "at_sentence": 17,
+    "delay": 1.8
+   },
+   "sprites": [
+    {
+     "name": "paper",
+     "mode": "rise",
+     "count": 5,
+     "size": 90,
+     "at_sentence": 16,
+     "delay": 0.8
+    }
+   ],
+   "pills": [
+    {
+     "text": "FAX: 1843",
+     "at_sentence": 17,
+     "delay": 0.4,
+     "color": "green"
+    },
+    {
+     "text": "TELEFONE: 1876",
+     "at_sentence": 17,
+     "delay": 1.8,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "from_sentence": 18,
+   "art": "logo"
+  }
+ ],
+ "thumb": {
+  "line1": "A HISTÓRIA",
+  "line2": "É MUITO DOIDA!",
+  "pill": "8 FATOS QUE PARECEM MENTIRA",
+  "arts": [
+   "pyramid_moon",
+   "emu"
+  ]
+ },
+ "descricao": "8 fatos da história que parecem mentira: Cleópatra viveu mais perto da chegada à Lua do que das pirâmides, uma guerra durou 38 minutos e Oxford é mais velha que o Império Asteca.\nTem ainda mamutes na época das pirâmides, xixi para lavar roupa em Roma, a Guerra dos Emus, a altura real de Napoleão e o fax mais velho que o telefone.\n\nSegue o @doido.masreal pra mais coisas doidas, mas reais.\n\n#curiosidades #historia #vocesabia #fatos #shorts",
+ "tags": [
+  "curiosidades",
+  "história",
+  "fatos históricos",
+  "você sabia",
+  "cleópatra",
+  "guerra dos emus",
+  "napoleão",
+  "mamutes",
+  "shorts",
+  "doido mas real"
+ ]
+}
