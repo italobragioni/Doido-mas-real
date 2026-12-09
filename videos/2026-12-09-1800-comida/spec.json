@@ -1,0 +1,254 @@
+{
+ "slug": "comida-que-parece-mentira",
+ "titulo_youtube": "Sua comida é mais doida do que você imagina 🤯 #shorts",
+ "narration": "A banana que você come é levemente radioativa. E essa nem é a coisa mais doida que tem no seu prato. A banana tem muito potássio, e uma pitadinha desse potássio é radioativa. Mas relaxa: a dose é minúscula e não faz mal nenhum. O mel praticamente não estraga. Já acharam potes de mel com uns 3.000 anos em tumbas do Egito, e ainda dava pra comer! Quando você come abacaxi, ele também está te comendo. Uma enzima dele, a bromelina, quebra as proteínas da sua boca, e é por isso que ela arde. O ketchup já foi vendido como remédio. Nos anos 1830, nos Estados Unidos, vendiam pílulas de tomate prometendo curar má digestão. As primeiras cenouras cultivadas eram roxas e amarelas. A cenoura laranja só ficou popular na Holanda, lá pelo século 17. Jogue uma maçã na água e ela boia. Cerca de 25% dela é ar! O amendoim não é uma castanha. Ele é uma leguminosa, parente do feijão, e cresce debaixo da terra. Ardido nem é um sabor. A capsaicina da pimenta engana o seu cérebro, que sente aquilo como se fosse calor de verdade. Doido, mas real. Comenta qual te pegou e segue pra parte dois.",
+ "scenes": [
+  {
+   "type": "hook",
+   "from_sentence": 0,
+   "hook_title": [
+    "8 FATOS DE",
+    "COMIDA QUE",
+    "PARECEM MENTIRA"
+   ],
+   "art": "plate",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "sparkle",
+     "mode": "rise",
+     "count": 6,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "from_sentence": 2,
+   "num": "#1",
+   "title": "BANANA RADIOATIVA",
+   "art": "banana_rad",
+   "anim": "shake",
+   "sprites": [
+    {
+     "name": "atom",
+     "mode": "orbit",
+     "count": 5,
+     "size": 90,
+     "at_sentence": 2,
+     "delay": 0.8
+    }
+   ],
+   "pills": [
+    {
+     "text": "POTÁSSIO-40",
+     "at_sentence": 2,
+     "delay": 1.2,
+     "color": "green"
+    },
+    {
+     "text": "DOSE MINÚSCULA",
+     "at_sentence": 3,
+     "delay": 0.3,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "from_sentence": 4,
+   "num": "#2",
+   "title": "O MEL NÃO ESTRAGA",
+   "art": "honey",
+   "anim": "float",
+   "sprites": [
+    {
+     "name": "drop",
+     "mode": "rise",
+     "count": 5,
+     "size": 80,
+     "at_sentence": 5,
+     "delay": 0.5
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 3000,
+    "at_sentence": 5,
+    "to_sentence": 5,
+    "to_delay": 1.5,
+    "fmt": "~{} ANOS"
+   },
+   "art_y": 840,
+   "art_size": 620
+  },
+  {
+   "from_sentence": 6,
+   "num": "#3",
+   "title": "O ABACAXI TE COME",
+   "art": "pineapple",
+   "anim": "wiggle",
+   "art2": {
+    "name": "tongue",
+    "at_sentence": 7,
+    "delay": 2.0
+   },
+   "pills": [
+    {
+     "text": "BROMELINA",
+     "at_sentence": 7,
+     "delay": 0.8,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "from_sentence": 8,
+   "num": "#4",
+   "title": "KETCHUP DE FARMÁCIA",
+   "art": "ketchup",
+   "anim": "pulse",
+   "sprites": [
+    {
+     "name": "pill",
+     "mode": "orbit",
+     "count": 5,
+     "size": 90,
+     "at_sentence": 9,
+     "delay": 0.3
+    }
+   ],
+   "pills": [
+    {
+     "text": "ANOS 1830",
+     "at_sentence": 9,
+     "delay": 0.3,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "from_sentence": 10,
+   "num": "#5",
+   "title": "CENOURA ERA ROXA",
+   "art": "carrots",
+   "anim": "wiggle",
+   "art2": {
+    "name": "carrot_orange",
+    "at_sentence": 11,
+    "delay": 0.0
+   },
+   "pills": [
+    {
+     "text": "HOLANDA • SÉCULO 17",
+     "at_sentence": 11,
+     "delay": 0.8,
+     "color": "white",
+     "size": 48
+    }
+   ]
+  },
+  {
+   "from_sentence": 12,
+   "num": "#6",
+   "title": "A MAÇÃ BOIA",
+   "art": "apple_float",
+   "anim": "float",
+   "sprites": [
+    {
+     "name": "bubble",
+     "mode": "rise",
+     "count": 6,
+     "size": 80,
+     "at_sentence": 12,
+     "delay": 0.6
+    }
+   ],
+   "counter": {
+    "from": 0,
+    "to": 25,
+    "at_sentence": 13,
+    "to_sentence": 13,
+    "to_delay": 0.8,
+    "fmt": "{}% AR"
+   },
+   "art_y": 840,
+   "art_size": 620
+  },
+  {
+   "from_sentence": 14,
+   "num": "#7",
+   "title": "AMENDOIM NÃO É CASTANHA",
+   "art": "peanut",
+   "anim": "float",
+   "art2": {
+    "name": "beans",
+    "at_sentence": 15,
+    "delay": 0.6
+   },
+   "pills": [
+    {
+     "text": "PARENTE DO FEIJÃO",
+     "at_sentence": 15,
+     "delay": 0.8,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "from_sentence": 16,
+   "num": "#8",
+   "title": "ARDIDO NÃO É SABOR",
+   "art": "chili",
+   "anim": "shake",
+   "art2": {
+    "name": "thermo",
+    "at_sentence": 17,
+    "delay": 1.0
+   },
+   "sprites": [
+    {
+     "name": "fire",
+     "mode": "rise",
+     "count": 6,
+     "size": 90,
+     "at_sentence": 17,
+     "delay": 0.5
+    }
+   ],
+   "pills": [
+    {
+     "text": "CAPSAICINA",
+     "at_sentence": 17,
+     "delay": 0.3,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "from_sentence": 18,
+   "art": "logo"
+  }
+ ],
+ "thumb": {
+  "line1": "SUA COMIDA",
+  "line2": "É MUITO DOIDA!",
+  "pill": "8 FATOS QUE PARECEM MENTIRA",
+  "arts": [
+   "banana_rad",
+   "pineapple"
+  ]
+ },
+ "descricao": "8 fatos de comida que parecem mentira: a banana é levemente radioativa, o mel praticamente não estraga e o abacaxi \"come\" a sua boca.\nTem ainda ketchup vendido como remédio, cenouras roxas, a maçã que boia, o amendoim que é parente do feijão e o ardido da pimenta que nem é sabor.\n\nSegue o @doido.masreal pra mais coisas doidas, mas reais.\n\n#curiosidades #comida #vocesabia #fatos #shorts",
+ "tags": [
+  "curiosidades",
+  "comida",
+  "fatos sobre comida",
+  "você sabia",
+  "banana radioativa",
+  "mel",
+  "abacaxi",
+  "ketchup",
+  "shorts",
+  "doido mas real"
+ ]
+}
